@@ -1,0 +1,17 @@
+<div
+  class="hero-banner d-flex align-items-center"
+  [ngStyle]="{ 'background-image': 'url(' + bgImage + ')' }"
+>
+  <div class="container text-center">
+    <div class="row">
+      <div class="col-12 col-md-10 col-lg-8 mx-auto">
+        <h1 class="fw-bold text-white display-6 display-md-4">
+          {{ title }}
+        </h1>
+        <p class="text-white fs-5 mt-3" *ngIf="subtitle">
+          {{ subtitle }}
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

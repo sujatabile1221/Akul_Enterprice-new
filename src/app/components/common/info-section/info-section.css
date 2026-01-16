@@ -1,0 +1,141 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Arial', sans-serif;
+}
+
+
+section.py-5.bg-light {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+}
+
+
+#turmeric-left {
+  position: relative;
+  padding-left: 15px;
+  padding-right: 15px;
+  max-width: 100%;
+}
+
+#turmeric-left h3 {
+  color: #1f4f3d;
+}
+
+#turmeric-left .border-start {
+  height: 30px;
+}
+
+#turmeric-left p {
+  color: #6c757d;
+}
+
+#turmeric-left .border-warning {
+  border-color: #ffc107 !important;
+}
+
+#turmeric-left .bg-warning.bg-opacity-10 {
+  background-color: rgba(255, 193, 7, 0.1) !important;
+  border-left: 4px solid #ffc107;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+@media (min-width: 1200px) {
+  #turmeric-left {
+    max-width: 700px;  /* slightly wider on large screens */
+  }
+}
+
+@media (min-width: 1600px) {
+  #turmeric-left {
+    max-width: 900px; /* extra-large screens */
+  }
+}
+
+#turmeric-right {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+#turmeric-right img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+#turmeric-right img:hover {
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+#turmeric-left {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+@media (min-width: 1200px) {
+  #turmeric-left {
+    max-width: 800px;
+    margin-left: auto; /* RIGHT side ला push */
+  }
+}
+
+#turmeric-right {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 991px) {
+  section.py-5.bg-light {
+    padding: 60px 15px;
+  }
+
+  #turmeric-left h3 {
+    font-size: 24px;
+  }
+
+  #turmeric-left p {
+    font-size: 14px;
+  }
+
+  #turmeric-left .bg-warning.bg-opacity-10 {
+    padding: 15px;
+  }
+
+  #turmeric-right img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .row.align-items-center.g-5 {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  #turmeric-left, 
+  #turmeric-right {
+    max-width: 100%;
+    margin-left: 0;
+    justify-content: center;
+    text-align: center;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  #turmeric-left .bg-warning.bg-opacity-10 {
+    padding: 12px;
+  }
+}

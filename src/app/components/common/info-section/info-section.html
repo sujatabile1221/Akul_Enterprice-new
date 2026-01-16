@@ -1,0 +1,40 @@
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- IMAGE : LEFT -->
+      <div class="col-12 col-lg-6 text-center order-1 order-lg-1" id="turmeric-right">
+        <img
+          [src]="image"
+          class="img-fluid rounded shadow"
+          alt="section image"
+        />
+      </div>
+
+      <!-- INFO : RIGHT -->
+      <div class="col-12 col-lg-6 order-2 order-lg-2" id="turmeric-left">
+        <div class="d-flex align-items-center mb-3">
+          <span class="border-start border-4 border-warning me-3" style="height: 30px;"></span>
+          <h3 class="fw-semibold fst-italic mb-0">
+            {{ heading }}
+          </h3>
+        </div>
+
+        <p class="text-muted">
+          {{ description1 }}
+        </p>
+
+        <p class="text-muted">
+          {{ description2 }}
+        </p>
+
+        <div class="p-4 mt-4 border-start border-4 border-warning bg-warning bg-opacity-10 rounded">
+          <em class="fw-semibold">
+            “{{ quote }}”
+          </em>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

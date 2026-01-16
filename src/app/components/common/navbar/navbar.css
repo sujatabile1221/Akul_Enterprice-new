@@ -1,0 +1,34 @@
+*{
+    
+}
+
+.top-bar {
+  background: #2f5535;
+  color: #fff;
+  font-size: 14px;
+  padding: 8px 0;
+}
+
+.social-icons i {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+.main-navbar {
+  background: #fff;
+}
+
+
+.nav-link.active {
+  color: #2f5535 !important;
+  font-weight: 600;
+}
+
+.contact {
+  font-size: 14px;
+}
+
+.contact i {
+  color: #f5a623;
+  margin-right: 6px;
+}

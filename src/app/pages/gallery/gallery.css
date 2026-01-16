@@ -1,0 +1,93 @@
+/* PAGE BACKGROUND */
+body {
+  background: #f8f8f8;
+}
+
+/* =========================
+   CONTAINER (ONLY CONTENT)
+   ========================= */
+.container {
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =========================
+   HEADINGS & TEXT
+   ========================= */
+h2 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   FILTER BUTTONS
+   ========================= */
+button.btn {
+  padding: 8px 25px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+button.btn:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   GALLERY GRID
+   ========================= */
+#gallery {
+  margin-top: 20px;
+}
+
+.gallery-box {
+  width: 100%;
+  height: 250px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.gallery-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-box:hover img {
+  transform: scale(1.05);
+}
+
+/* Center gallery items properly */
+#gallery .col-lg-4,
+#gallery .col-md-6,
+#gallery .col-12 {
+  display: flex;
+  justify-content: center;
+}
+
+/* =========================
+   FOOTER FIX (IMPORTANT)
+   ========================= */
+app-footer {
+  display: block;
+  width: 100%;
+  max-width: 100vw;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 576px) {
+  .gallery-box {
+    height: 200px;
+  }
+}

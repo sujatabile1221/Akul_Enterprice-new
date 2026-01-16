@@ -1,0 +1,158 @@
+/* HERO SECTION */
+.hero-section {
+  background: #f9f7f1;
+  padding: 90px 15px 60px;
+  position: relative;
+  overflow: hidden; /* prevents images from overflowing */
+}
+
+.hero-subtitle {
+  color: #7a8f7a;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+
+.small-icon {
+  width: 30px;
+}
+
+.hero-title {
+  font-size: 56px;
+  font-weight: 700;
+  color: #2f5538;
+  line-height: 1.2;
+  margin: 15px 0 25px;
+}
+
+.hero-buttons .btn {
+  padding: 12px 32px;
+  border-radius: 30px;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-learn {
+  background: #f2c94c;
+  color: #2f5538;
+}
+
+.btn-shop {
+  background: #2f5538;
+  color: #fff;
+}
+
+/* HERO IMAGES */
+.hero-img {
+  width: 100%;
+  max-width: 500px;    /* limit max width */
+  height: auto;
+  object-fit: contain;
+  display: inline-block;
+}
+
+.floating-leaf {
+  position: absolute;
+  top: -40px;
+  right: 40px;
+  width: 70px;
+  height: auto;
+}
+
+/* FEATURES STRIP */
+.features-strip {
+  background: #ffffff;
+  padding: 30px 15px;
+  box-shadow: 0 -10px 20px rgba(0,0,0,0.05);
+}
+
+.feature-item {
+  border-right: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.feature-item:last-child {
+  border-right: none;
+}
+
+.feature-item i {
+  font-size: 32px;
+  color: #4caf50;
+  margin-bottom: 10px;
+}
+
+.feature-item h6 {
+  font-weight: 600;
+  color: #2f5538;
+  margin-bottom: 4px;
+}
+
+.feature-item p {
+  font-size: 14px;
+  color: #7a8f7a;
+}
+
+/* RESPONSIVE FIXES */
+@media (max-width: 991px) {
+  .hero-title {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-section {
+    padding: 60px 20px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-buttons {
+    flex-direction: column !important;
+    gap: 10px;
+  }
+
+  .hero-buttons .btn {
+    width: 100% !important;
+  }
+
+  .floating-leaf {
+    width: 50px;
+    top: -20px;
+    right: 20px;
+  }
+
+  .feature-item {
+    border-right: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  .feature-item:last-child {
+    border-bottom: none;
+  }
+
+  .feature-item i {
+    font-size: 28px;
+  }
+}
+
+/* EXTRA LARGE SCREENS FIX */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-img {
+    max-height: 520px;
+    max-width: 550px;
+  }
+
+  .hero-title {
+    font-size: 64px;
+  }
+}

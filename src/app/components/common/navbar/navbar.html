@@ -1,0 +1,61 @@
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="container d-flex justify-content-between align-items-center ">
+    <span>Delivering Nature’s Goodness, Globally</span>
+
+    <div class="social-icons">
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-linkedin-in"></i>
+      <i class="fab fa-facebook-f"></i>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg main-navbar">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="../../../../assets/images/icons/logo.jpg" height="40">
+
+    </a>
+
+    <!-- Toggle (Mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto gap-3">
+        <li class="nav-item"><a class="nav-link active" routerLink="/home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" routerLink="/about">About</a></li>
+
+        <div class="dropdown">
+          <button class="btn  dropdown-toggle" type="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Products
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink="/turmeric">Turmeric Fingers</a></li>
+            <!-- <li><a class="dropdown-item" routerLink="/terry">Terry Towels</a></li> -->
+            <li><a class="dropdown-item" routerLink="/agro">Agro product</a></li>
+          </ul>
+        </div>
+
+
+        <li class="nav-item"><a class="nav-link" routerLink="/gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" routerLink="/contact">Contact</a></li>
+        <router-outlet></router-outlet>
+      </ul>
+
+      <!-- Contact -->
+      <div class="contact text-end">
+        <div><i class="fas fa-phone"></i> +91 9156194055</div>
+        <div><i class="fas fa-envelope"></i> akulenterprisesindia@gmail.com</div>
+      </div>
+    </div>
+
+  </div>
+</nav>

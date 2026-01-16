@@ -1,0 +1,81 @@
+/* Reset & basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+}
+
+/* Container fix for extra-large screens */
+.container {
+  max-width: 1400px; /* wider container for big screens */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Headings */
+h2 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Filter Buttons */
+.filter-buttons .btn {
+  margin: 5px;
+  padding: 8px 25px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.filter-buttons .btn:hover {
+  transform: scale(1.05);
+}
+
+/* Gallery */
+.gallery-box {
+  border-radius: 18px;
+  overflow: hidden;
+  width: 100%;
+  height: 250px; /* same height for all images */
+}
+
+.gallery-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ensures all images fill box */
+  transition: transform 0.4s ease;
+}
+
+.gallery-box:hover img {
+  transform: scale(1.05);
+}
+
+/* Center gallery images in columns */
+#gallery .col-lg-4,
+#gallery .col-md-6,
+#gallery .col-12 {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Small screens adjustments */
+@media (max-width: 576px) {
+  .gallery-box {
+    height: 200px;
+  }
+}

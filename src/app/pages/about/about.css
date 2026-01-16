@@ -1,0 +1,34 @@
+.img-wrapper {
+  display: inline-block;
+  padding: 12px;
+  border: 4px solid #e0a400;
+  border-radius: 15px;
+}
+
+.founder-img {
+  border-radius: 12px;
+}
+
+.founder-title {
+  font-style: italic;
+  color: #2f5d3a;
+  font-size: 18px;
+}
+
+.founder-name {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.quote {
+  border-left: 4px solid #2f5d3a;
+  padding-left: 15px;
+  font-style: italic;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.founder-desc {
+  color: #555;
+  line-height: 1.7;
+}
